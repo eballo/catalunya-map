@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.21.0] - 2026-12-05
+
+### Changed
+- Bump cross-spawn from 7.0.6 to 7.1.2 (#116)
+
 ## [13.20.0] - 2026-12-05
 
 ### Changed
