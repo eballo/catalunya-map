@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.22.1] - 2026-12-20
+
+### Changed
+- fix: drop Bootstrap and unused files from the demo and update jQuery (#119)
+
 ## [13.22.0] - 2026-12-05
 
 ### Changed
