@@ -61,7 +61,7 @@ class CatMap {
                 return na.localeCompare(nb);
             });
 
-            // Create list with bootstrap styles
+            // Create the comarca list; the host page styles list-group and badge
             for (let comarca of llistaComarques) {
                 this.create_list_group_item(comarca);
             }

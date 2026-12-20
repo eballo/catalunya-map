@@ -38,13 +38,9 @@ Interactive vectorial map of Catalunya based on a SVG/VML and the library RaphaÃ
     ...
     <meta name="viewport" content="width=device-width">
     <!-- Jquery & Raphaeljs -->
-    <script type="text/javascript" src="js/jquery-3.2.1.min.js"></script>
+    <script type="text/javascript" src="js/jquery-3.8.0.min.js"></script>
     <script type="text/javascript" src="js/raphael-min.js"></script>
     <script type="text/javascript" src="js/scale.raphael.js"></script>
-    <!-- Bootstrap -->
-    <script type="text/javascript" src="js/bootstrap.min.js"></script>
-    <link rel="stylesheet" href="css/bootstrap-theme.min.css">
-    <link rel="stylesheet" href="css/bootstrap.min.css">
     <!-- custom styles -->
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/catalunya-map-v3.css">
@@ -123,7 +119,6 @@ The [demo](./demo.md) has a button for each of these options; its state lives in
 - [RaphaÃ«lJs](http://raphaeljs.com)
 - [raphael-scale.js](http://www.shapevent.com/scaleraphael/)
 - [JQuery](http://jquery.com/)
-- [Bootstrap](http://getbootstrap.com/)
 
 ## Inspiration Links
 - [http://codecanyon.net/item/interactive-svg-usa-map/full_screen_preview/1021095](http://codecanyon.net/item/interactive-svg-usa-map/full_screen_preview/1021095)
@@ -153,14 +148,11 @@ Since version 10.0 uses [webpack](https://webpack.js.org/).
    ```
 
 ### Configuration
-add a .env file and set up your google api key and the other required env variables. Check the .env.sample for more information, and create the following files: .env (local) .env.production (production)
+Check `.env.sample` for the available settings, and create the following files: `.env` (local) and `.env.production` (production).
 
 ```
-SERVER_HOST=/js/catalunya-map-path-sample-min.json
 DEBUG=true
 ```
-
-NOTE: it is important that the server host starts with a '/' like in the sample.
 
 Building the theme requires [node.js](http://nodejs.org/download/). We recommend you update to the latest version of npm: `npm install -g npm@latest`.
 
@@ -171,7 +163,7 @@ From the command line:
 3. Start development server: `npm run start`
 4. (optional) Build and watch: `npm run buildWatch`
 
-Open your browser [localhost:9000](http://localhost:9000/)
+Open your browser [localhost:9090](http://localhost:9090/)
 
 ### Available node commands
 
