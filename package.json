@@ -34,7 +34,7 @@
     "js-yaml@3": {
       "argparse": "^2.0.1"
     },
-    "minimatch": "^11.0.10",
+    "minimatch": "^11.0.31",
     "glob": "^14.0.6"
   },
   "author": "eballo",
