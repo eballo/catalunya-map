@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.25.0] - 2026-12-31
+
+### Changed
+- Bump ws from 8.23.1 to 8.23.4 (#122)
+- Bump js-yaml from 3.15.2 to 3.15.3 (#123)
+
 ## [13.24.0] - 2026-12-31
 
 ### Changed
