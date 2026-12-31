@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.24.0] - 2026-12-31
+
+### Changed
+- Bump minimatch from 11.0.10 to 11.0.31 (#121)
+
 ## [13.23.0] - 2026-12-21
 
 ### Changed
